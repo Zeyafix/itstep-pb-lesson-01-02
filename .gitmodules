@@ -1,0 +1,6 @@
+[submodule "main"]
+	path = main
+	url = https://github.com/Zeyafix/itstep-pb-main-01-02.git
+[submodule "hw"]
+	path = hw
+	url = https://github.com/Zeyafix/itstep-pb-hw-02.git
